@@ -27,17 +27,26 @@ print(odd_occurrences_in_array(a))
 
 # Inefficient example
 #####################
-def inefficient_example(arr=[]):
+def odd_occurrences_in_array_inefficient(arr=[]):
     missingNum = 0
     numRep = [[0,0]]
 
+    # For each element in arr
     for x in arr:
+
+        # Compare the element of arr to every element in numRep
         for y in range(len(numRep)):
+
+            # If there is a match, add one to the number of repetitions
+            # Otherwise add it to the numRep nested array
             if x == numRep[y][0]:
                 numRep[y][1] += 1
                 break
             if y == len(numRep)-1:
                 numRep.append([x,1])
+
+    # Find the value that has no repetition, or [i,1], 
+    # Where i is the value and 1 is the number of appearances in the array
     for y in numRep:
         if y[1] == 1:
             missingNum = y[0]
@@ -45,4 +54,4 @@ def inefficient_example(arr=[]):
 
     return(missingNum)
 
-# print(inefficient_example(a))
+# print(odd_occurrences_in_array_inefficient(a))

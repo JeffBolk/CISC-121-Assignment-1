@@ -4,8 +4,13 @@
 
 def perm_missing_elem(arr=[]):
     length = len(arr)
+    # Calculate the sum of an incremental array of len(arr)
     sumNum = (length/2) * (2+(length-1)) # AI Assisted Formula: https://chatgpt.com/share/6af0c7fd-8440-83e9-b04b-8c41207d858f
+    
+    # Calculate the actual sum of arr
     x = sum(arr)
+
+    # Compare the two sums to calculate the value that is missing
     return (int(length-(x-sumNum)+1)) # Use int() to clean output
 
 # Test the function
