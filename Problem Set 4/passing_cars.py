@@ -1,6 +1,6 @@
 # Jeffrey Bolk
 # 2026-11-08
-# Find the number that appears less than twice in an array
+# Counting passing cars
 
 # I started with the function passing_cars_inefficient()
 # This function works well. However, it run with a time complexity of O(N^2).
@@ -25,7 +25,7 @@ def passing_cars(arr=[]):
             eastCar += 1
 
         # Add all eastbound car-count if a west-bound car approaches
-        if a[x] == 1:
+        elif a[x] == 1:
             numPass += eastCar
     return(numPass)
 

@@ -11,7 +11,7 @@ def perm_missing_elem(arr=[]):
     x = sum(arr)
 
     # Compare the two sums to calculate the value that is missing
-    return (int(length-(x-sumNum)+1)) # Use int() to clean output
+    return (int((length-(x-sumNum))+1)) # Use int() to clean output
 
 # Test the function
 a = [98, 36, 52, 67, 22, 89, 2, 8, 29, 7,
